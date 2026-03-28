@@ -1,0 +1,1 @@
+C:\Users\vitor.reis\Desktop\Tetse\SolidWorksReader\obj\Release\net6.0-windows\SWAssemblyManager.csproj.AssemblyReference.cache
